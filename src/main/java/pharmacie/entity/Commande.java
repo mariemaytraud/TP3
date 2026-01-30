@@ -60,4 +60,9 @@ public class Commande {
 	@JsonIgnoreProperties({"commandes"})
 	private Dispensaire dispensaire;
 
+    public void setNumero(int i) {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'setNumero'");
+    }
+
 }

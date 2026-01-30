@@ -88,5 +88,10 @@ public class Medicament {
 	@OneToMany(mappedBy = "medicament", cascade = {CascadeType.PERSIST, CascadeType.MERGE, CascadeType.REFRESH})
 	private List<Ligne> lignes = new LinkedList<>();
 
+    public void setReference(String string) {
+        // TODO Auto-generated method stub
+        throw new UnsupportedOperationException("Unimplemented method 'setReference'");
+    }
+
 
 }
